@@ -1,0 +1,55 @@
+[
+  {
+    "id": "admin1",
+    "username": "admin",
+    "password": "$2a$10$jXWW4iwpQZw0OGpJzTznKO5jLGTiplDQoO82ezD0gKpqw0SyR2nAO",
+    "name": "Dr. Sarah Mitchell",
+    "role": "admin",
+    "email": "admin@academy.edu"
+  },
+  {
+    "id": "teacher1",
+    "username": "teacher1",
+    "password": "$2a$10$ARSANPsCJYf5LqBJUGONH.SX1xTdaI5feZXava4gC5GRAhNGrn8gy",
+    "name": "Prof. James Wilson",
+    "role": "teacher",
+    "email": "j.wilson@academy.edu",
+    "department": "Computer Science"
+  },
+  {
+    "id": "teacher2",
+    "username": "teacher2",
+    "password": "$2a$10$Y4mHBzOtZyGi1qFOpEAjoODBdeybKw/5sMMKJD3qr4NrVTUqwhtgO",
+    "name": "Prof. Emily Chen",
+    "role": "teacher",
+    "email": "e.chen@academy.edu",
+    "department": "Mathematics"
+  },
+  {
+    "id": "student1",
+    "username": "student1",
+    "password": "$2a$10$S2lPFC57ThaybszYnF/cn.hd675canUp/6FCkpyfJQB3zPlz6rTh6",
+    "name": "Alex Johnson",
+    "role": "student",
+    "email": "alex.j@academy.edu",
+    "enrollmentYear": 2024
+  },
+  {
+    "id": "student2",
+    "username": "student2",
+    "password": "$2a$10$KWY1LKU6TXSLOLnXkMQDXeUg96fVwUwTpISfcmYS6OhRtv3CP11e2",
+    "name": "Maria Garcia",
+    "role": "student",
+    "email": "maria.g@academy.edu",
+    "enrollmentYear": 2024
+  },
+  {
+    "id": "student3",
+    "username": "student3",
+    "password": "$2a$10$o0.dgXxu6ef8dWGOGR7FFeqk/eySIkCLWntC7FgpbQDscdG8Wfrzm",
+    "name": "Ryan Patel",
+    "role": "student",
+    "email": "ryan.p@academy.edu",
+    "enrollmentYear": 2025
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "course1",
+    "name": "Data Structures & Algorithms",
+    "code": "CS201",
+    "teacherId": "teacher1",
+    "studentIds": ["student1", "student2"],
+    "credits": 4,
+    "semester": "Spring 2026"
+  },
+  {
+    "id": "course2",
+    "name": "Linear Algebra",
+    "code": "MATH301",
+    "teacherId": "teacher2",
+    "studentIds": ["student1", "student3"],
+    "credits": 3,
+    "semester": "Spring 2026"
+  },
+  {
+    "id": "course3",
+    "name": "Web Development",
+    "code": "CS305",
+    "teacherId": "teacher1",
+    "studentIds": ["student2", "student3"],
+    "credits": 3,
+    "semester": "Spring 2026"
+  }
+]

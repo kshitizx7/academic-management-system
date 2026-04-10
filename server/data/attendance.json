@@ -1,0 +1,19 @@
+[
+  {
+    "id": "att1775818459424",
+    "courseId": "course1",
+    "date": "2026-04-10",
+    "records": [
+      {
+        "studentId": "student1",
+        "status": "present"
+      },
+      {
+        "studentId": "student2",
+        "status": "absent"
+      }
+    ],
+    "markedBy": "teacher1",
+    "markedAt": "2026-04-10T10:54:19.424Z"
+  }
+]
